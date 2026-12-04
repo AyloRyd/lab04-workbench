@@ -1,0 +1,412 @@
+{"kind": "ask", "run_id": "0d11ada1d2bb", "input": "Чи може користувач оцінити місто, у якому жив, але куди окремо не їздив?", "sources": ["Шкала оцінок міста#Хто може оцінити", "Оцінка видаляється з останнім візитом#Оцінка видаляється з останнім візитом", "Шкала оцінок міста#Шкала оцінок міста", "Критерії оцінювання#Критерії оцінювання"], "invalid": [], "seconds": 8.79}
+{"kind": "ask", "run_id": "a3624abdbf75", "input": "Чому Flanr імпортує міста з Geofabrik, а не з Geoapify?", "sources": ["Імпорт з Geofabrik#Імпорт з Geofabrik", "Імпорт з Geofabrik#Оновлення даних", "Поселення без меж#Поселення без меж", "Імпорт з Geofabrik#Чому Geofabrik, а не Geoapify"], "invalid": [], "seconds": 2.64}
+{"kind": "ask", "run_id": "60b0f1e466d6", "input": "Що відбувається з оцінкою, якщо видалити останній візит?", "sources": ["Оцінка видаляється з останнім візитом#Що відбувається при видаленні останнього візиту", "Оцінка видаляється з останнім візитом#Яку альтернативу відкинули", "Оцінка видаляється з останнім візитом#Оцінка видаляється з останнім візитом", "Приватність профілю#Чому одне налаштування замість двох"], "invalid": [], "seconds": 2.35}
+{"kind": "ask", "run_id": "d4200f28bdb6", "input": "Чи може місто бути одночасно у відвіданих і запланованих?", "sources": ["Списки за замовчуванням#Взаємовиключність", "Міста, де жив користувач#Правила", "Приватність профілю#Чому одне налаштування замість двох", "Міста, де жив користувач#Міста, де жив користувач"], "invalid": [], "seconds": 5.75}
+{"kind": "ask", "run_id": "95bb0624c1da", "input": "Як Flanr заробляє на бронюванні житла?", "sources": ["Що вважати візитом#Що вважати візитом", "Технологічний стек#Технологічний стек", "Імпорт з Geofabrik#Оновлення даних", "Поселення і муніципалітет#Поселення і муніципалітет"], "invalid": [], "seconds": 16.03}
+{"kind": "team", "run_id": "6ca5a070d1ca", "input": "Користувач може позначити місто як заплановане прямо з картки міста на карті одним натисканням.", "requirement_id": "FR-MAP-900", "stop_reason": "approved", "drafts": 1, "kb_context_found": true, "seconds": 44.69}
+{"kind": "team", "run_id": "f8aaa384dd2e", "input": "Користувач може відфільтрувати свої відвідані міста за роком першого візиту.", "requirement_id": "FR-VIS-900", "stop_reason": "approved", "drafts": 1, "kb_context_found": true, "seconds": 13.6}
+{"kind": "team", "run_id": "cb410f968465", "input": "Користувач може позначити місто, де жив раніше, з періодом проживання від і до.", "requirement_id": "FR-CITY-900", "stop_reason": "approved", "drafts": 1, "kb_context_found": true, "seconds": 85.63}
+{"kind": "team", "run_id": "0d56dc38084b", "input": "Користувач бачить на сторінці міста, скільки його підписок уже відвідали це місто.", "requirement_id": "FR-CITY-900", "stop_reason": "approved", "drafts": 1, "kb_context_found": true, "seconds": 188.81}
+Node execution failed with exception
+Traceback (most recent call last):
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/tracing.py", line 260, in _start_inference_span
+    from opentelemetry.util.genai.invocation import CLIENT_INFERENCE_CONTEXT_KEY
+ModuleNotFoundError: No module named 'opentelemetry.util.genai'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 176, in run
+    await self._execute_node(ctx, node_input)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 421, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 433, in _run_node_loop
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_base_node.py", line 218, in run
+    item = await anext(agen, _sentinel)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 710, in _run_impl
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_llm_agent_wrapper.py", line 494, in run_llm_agent_as_node
+    async for event in run_iter:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 377, in run_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 479, in _run_with_lifecycle
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 442, in _run
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 659, in _run_async_impl
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 295, in run_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 378, in _run_one_step_async
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 561, in _call_llm_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_model_call.py", line 324, in call_llm_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_model_call.py", line 285, in _call_llm_with_tracing
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 611, in _run_and_handle_error
+    async for response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 579, in run_and_handle_error
+    raise model_error
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 556, in run_and_handle_error
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/utils/_runner_utils.py", line 66, in _stream_in_caller_scope
+    item = await _InContext(ctx, agen.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/utils/_runner_utils.py", line 93, in __await__
+    waiting_on = self._ctx.run(coro.send, value)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 470, in _record_model_responses
+    async for llm_response in timed:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 1119, in time_model_awaits
+    async for response in responses:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 385, in generate_content_async
+    response = await maybe_without_genai_instrumentation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 8447, in generate_content
+    response = await self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 8246, in _generate_content_with_continuation
+    response = await self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6838, in _generate_content
+    response = await self._api_client.async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2432, in async_request
+    result = await self._async_request(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2365, in _async_request
+    return await self._async_retry(  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2286, in _async_request_once
+    await errors.APIError.raise_for_async_response(response)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 279, in raise_for_async_response
+    await cls.raise_error_async(status_code, response_json, response)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 303, in raise_error_async
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Root node req_team failed.
+Traceback (most recent call last):
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner_utils.py", line 273, in _drive_root_node
+    await root_ctx._run_node_internal(  # pylint: disable=protected-access
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/context.py", line 521, in _run_node_internal
+    return await _dynamic_node_scheduler.run_node_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_dynamic_node_scheduler.py", line 859, in run_node_internal
+    raise DynamicNodeFailError(
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node req_team failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 873, in _cleanup_root_task
+    await task
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner_utils.py", line 282, in _drive_root_node
+    raise e.error
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 176, in run
+    await self._execute_node(ctx, node_input)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 421, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 433, in _run_node_loop
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_base_node.py", line 218, in run
+    item = await anext(agen, _sentinel)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 710, in _run_impl
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_llm_agent_wrapper.py", line 494, in run_llm_agent_as_node
+    async for event in run_iter:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 377, in run_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 479, in _run_with_lifecycle
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 442, in _run
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 659, in _run_async_impl
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 295, in run_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 378, in _run_one_step_async
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 561, in _call_llm_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_model_call.py", line 324, in call_llm_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_model_call.py", line 285, in _call_llm_with_tracing
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 611, in _run_and_handle_error
+    async for response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 579, in run_and_handle_error
+    raise model_error
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 556, in run_and_handle_error
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/utils/_runner_utils.py", line 66, in _stream_in_caller_scope
+    item = await _InContext(ctx, agen.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/utils/_runner_utils.py", line 93, in __await__
+    waiting_on = self._ctx.run(coro.send, value)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 470, in _record_model_responses
+    async for llm_response in timed:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 1119, in time_model_awaits
+    async for response in responses:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 385, in generate_content_async
+    response = await maybe_without_genai_instrumentation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 8447, in generate_content
+    response = await self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 8246, in _generate_content_with_continuation
+    response = await self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6838, in _generate_content
+    response = await self._api_client.async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2432, in async_request
+    result = await self._async_request(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2365, in _async_request
+    return await self._async_retry(  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2286, in _async_request_once
+    await errors.APIError.raise_for_async_response(response)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 279, in raise_for_async_response
+    await cls.raise_error_async(status_code, response_json, response)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 303, in raise_error_async
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Traceback (most recent call last):
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner_utils.py", line 273, in _drive_root_node
+    await root_ctx._run_node_internal(  # pylint: disable=protected-access
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/context.py", line 521, in _run_node_internal
+    return await _dynamic_node_scheduler.run_node_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_dynamic_node_scheduler.py", line 859, in run_node_internal
+    raise DynamicNodeFailError(
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node req_team failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/eval/real_runs.py", line 53, in <module>
+    main()
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/eval/real_runs.py", line 40, in main
+    run = service.run_team(text)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/workbench/service.py", line 74, in run_team
+    result = run_agent(self.team_agent, request, on_event)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/workbench/runner.py", line 64, in run_agent
+    return asyncio.run(run_agent_async(agent, text, on_event))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/workbench/runner.py", line 34, in run_agent_async
+    async for event in runner.run_async(user_id="analyst", session_id=session.id, new_message=message):
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 1255, in run_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 581, in _run_node_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner_utils.py", line 327, in run_node_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner_utils.py", line 306, in _run
+    await runner._cleanup_root_task(  # pylint: disable=protected-access
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 873, in _cleanup_root_task
+    await task
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner_utils.py", line 282, in _drive_root_node
+    raise e.error
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 176, in run
+    await self._execute_node(ctx, node_input)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 421, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 433, in _run_node_loop
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_base_node.py", line 218, in run
+    item = await anext(agen, _sentinel)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 710, in _run_impl
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/workflow/_llm_agent_wrapper.py", line 494, in run_llm_agent_as_node
+    async for event in run_iter:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 377, in run_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 479, in _run_with_lifecycle
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 442, in _run
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 659, in _run_async_impl
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 295, in run_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 378, in _run_one_step_async
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 561, in _call_llm_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_model_call.py", line 324, in call_llm_async
+    async for event in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_model_call.py", line 285, in _call_llm_with_tracing
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 611, in _run_and_handle_error
+    async for response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 579, in run_and_handle_error
+    raise model_error
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 556, in run_and_handle_error
+    async for llm_response in agen:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/utils/_runner_utils.py", line 66, in _stream_in_caller_scope
+    item = await _InContext(ctx, agen.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/utils/_runner_utils.py", line 93, in __await__
+    waiting_on = self._ctx.run(coro.send, value)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/core/_finalizer.py", line 470, in _record_model_responses
+    async for llm_response in timed:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/telemetry/_instrumentation.py", line 1119, in time_model_awaits
+    async for response in responses:
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 385, in generate_content_async
+    response = await maybe_without_genai_instrumentation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 8447, in generate_content
+    response = await self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 8246, in _generate_content_with_continuation
+    response = await self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6838, in _generate_content
+    response = await self._api_client.async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2432, in async_request
+    result = await self._async_request(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2365, in _async_request
+    return await self._async_retry(  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2286, in _async_request_once
+    await errors.APIError.raise_for_async_response(response)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 279, in raise_for_async_response
+    await cls.raise_error_async(status_code, response_json, response)
+  File "/home/ayloryd/Documents/nure/7/ai/lab04-workbench/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 303, in raise_error_async
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
