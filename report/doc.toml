@@ -1,0 +1,16 @@
+# Спільні дані звітів з ШІУПІ (шаблон beauloxe, @local/nure:0.3.0).
+subject = "ШІУПІ"
+
+[[authors]]
+name = "Малишкін А. С."
+edu-program = "ПЗПІ"
+group = "23-2"
+gender = "m"
+
+[[mentors]]
+name = "Каук В. І."
+degree = "к.т.н., доцент кафедри ПІ"
+gender = "m"
+
+[data."ХНУРЕ".subjects]
+"ШІУПІ" = "Штучний інтелект у програмній інженерії"

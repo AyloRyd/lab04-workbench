@@ -1,0 +1,16 @@
+$ uv run pytest -v
+  tests/test_app.py::test_three_tabs PASSED                                [  7%]
+  tests/test_app.py::test_chat_answer_has_obsidian_link PASSED             [ 14%]
+  tests/test_app.py::test_team_run_and_human_in_the_loop PASSED            [ 21%]
+  tests/test_app.py::test_missing_config_message PASSED                    [ 28%]
+  tests/test_app.py::test_model_error_is_shown_not_crashing PASSED         [ 35%]
+  tests/test_exporters.py::test_criterion_to_steps PASSED                  [ 42%]
+  tests/test_exporters.py::test_feature_has_tag_and_scenarios PASSED       [ 50%]
+  tests/test_exporters.py::test_save_never_overwrites PASSED               [ 57%]
+  tests/test_exporters.py::test_slugify_keeps_cyrillic PASSED              [ 64%]
+  tests/test_service.py::test_team_gets_kb_context_and_logs_run PASSED     [ 71%]
+  tests/test_service.py::test_ask_returns_sources_from_tools PASSED        [ 78%]
+  tests/test_service.py::test_save_requires_reviewer PASSED                [ 85%]
+  tests/test_storage.py::test_add_rate_summary PASSED                      [ 92%]
+  tests/test_storage.py::test_check_constraints PASSED                     [100%]
+============================== 14 passed in 9.59s ==============================
